@@ -3,6 +3,21 @@
 Persalys Presentations
 ======================
 
+User day 2026
+-------------
+
+- `Program of the day <https://persalys.fr/art021_ju_2_persalys.php>`_
+- `News of Persalys since 2024 <https://github.com/persalys/presentation/blob/main/userday2026/UsersDay-2026-PERSALYS.pdf>`_
+- `Roadmap of Persalys <https://github.com/persalys/presentation/blob/main/userday2026/JU_persalys_2026_future.pdf>`_
+- `Badr Cherqaoui (EDF) - Visualisation des défauts de tube GV <https://github.com/persalys/presentation/blob/main/userday2026/Badr_Cherqaoui.pdf>`_
+- Marie Le Portz (EDF, DQRE) - Évaluation des défauts de tubes d’échangeurs par simulations éléments finis en courants de Foucault
+- `Ronan Georgeault (Somfy) et Oussama Braydi (Phimeca) - Optimisation d'une gamme de moteurs <https://github.com/persalys/presentation/blob/main/userday2026/Optimisation_gamme_moteurs_version_diffusion.pdf>`_
+- Jessica Vaz Scheffer (EDF) - Procédés flexibles pour le captage de CO₂
+- Elie Chalopin (Naval Group) - Calculs de performance d'un système de pressurisation
+- `Antoine Dumas (Phimeca) - Analyses probabilistes d'une aube directrice de sortie <https://github.com/persalys/presentation/blob/main/userday2026/UPBEAT_OGV_structural_probabilistic_analysis_2026.pdf>`_
+- Antoine Ajenjo (EDF) - Présentation de l'interface personnalisée SMOKALYS (presentation not available)
+- `Ovidiu Mircescu (EDF) - Intégration de Persalys dans Salomé et calcul HPC <https://github.com/persalys/presentation/blob/main/userday2026/Mircescu_Persalys_Salome_HPC.pdf>`_
+
 User day 2024
 -------------
 
